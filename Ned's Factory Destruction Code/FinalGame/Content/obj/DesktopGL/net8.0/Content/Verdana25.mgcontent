@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Verdana25.spritefont</SourceFile>
+  <SourceTime>2026-04-27T11:03:35.4334038-04:00</SourceTime>
+  <DestFile>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/bin/DesktopGL/Content/Verdana25.xnb</DestFile>
+  <DestTime>2026-04-27T11:04:17.8236793-04:00</DestTime>
+  <Importer>FontDescriptionImporter</Importer>
+  <ImporterTime>2025-06-02T06:31:02-04:00</ImporterTime>
+  <Processor>FontDescriptionProcessor</Processor>
+  <ProcessorTime>2025-06-02T06:31:02-04:00</ProcessorTime>
+  <Parameters>
+    <Key>PremultiplyAlpha</Key>
+    <Value>True</Value>
+  </Parameters>
+  <Parameters>
+    <Key>TextureFormat</Key>
+    <Value>Compressed</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

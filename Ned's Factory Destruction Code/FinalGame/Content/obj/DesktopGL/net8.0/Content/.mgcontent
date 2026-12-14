@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/26.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/angry.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Biker_idle.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Biker_jump.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Biker_run.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/box.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Cyborg_attack1.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Cyborg_run.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/fire.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Fonts/FootlightMT.spritefont</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/lose.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/mgbackground.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/PlaceHolderTiles/bluePlaceHolder.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/PlaceHolderTiles/grayPlaceHolder.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/tempTile.jpg</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/32x32Outline.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_01.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_02.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_03.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_04.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_05.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_06.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_07.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_08.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_09.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_10.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_11.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_12.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_13.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_14.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_15.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_16.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_17.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_18.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_19.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_20.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_21.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_22.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_23.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_24.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_25.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_26.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_27.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_28.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_29.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_30.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_31.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_32.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_33.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_34.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_35.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_36.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_37.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_38.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_39.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_40.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_41.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_42.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_43.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_44.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_45.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_46.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_47.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_48.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_49.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_50.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_51.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_52.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_53.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_54.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_55.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_56.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_57.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_58.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_59.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_60.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_61.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_62.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_63.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tile_64.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Tiles/Tileset.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/title.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/trophy.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_01.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_02.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_03.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_04.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_05.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_06.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_07.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_08.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_09.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_10.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_11.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_12.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_13.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_14.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_15.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_16.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_17.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_18.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_19.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_20.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_21.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_22.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_23.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_24.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_25.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_26.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_27.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_28.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_29.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_30.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_31.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_32.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_33.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_34.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_35.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_36.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_37.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_38.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_39.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/UiElements/Icon_40.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Verdana.spritefont</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/Verdana25.spritefont</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/win.png</File>
+    <File>C:/Users/mmcke/OneDrive/Desktop/Group106-CAMN/FinalGame/Content/wire.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

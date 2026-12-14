@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|c:\\users\\mmcke\\onedrive\\desktop\\group106-camn\\finalgame\\game1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|solutionrelative:game1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|c:\\users\\mmcke\\onedrive\\desktop\\group106-camn\\finalgame\\content\\levels\\testlevel.level||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|solutionrelative:content\\levels\\testlevel.level||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|c:\\users\\mmcke\\onedrive\\desktop\\group106-camn\\finalgame\\leveldesigner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|solutionrelative:leveldesigner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|c:\\users\\mmcke\\onedrive\\desktop\\group106-camn\\finalgame\\content\\levels\\custom.level||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|solutionrelative:content\\levels\\custom.level||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|c:\\users\\mmcke\\onedrive\\desktop\\group106-camn\\finalgame\\content\\main.spritefont||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|solutionrelative:content\\main.spritefont||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|c:\\users\\mmcke\\onedrive\\desktop\\group106-camn\\finalgame\\content\\26.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|solutionrelative:content\\26.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|c:\\users\\mmcke\\onedrive\\desktop\\group106-camn\\finalgame\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|solutionrelative:level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|c:\\users\\mmcke\\onedrive\\desktop\\group106-camn\\finalgame\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|solutionrelative:enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|c:\\users\\mmcke\\onedrive\\desktop\\group106-camn\\finalgame\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|solutionrelative:player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|c:\\users\\mmcke\\onedrive\\desktop\\group106-camn\\finalgame\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BA64C4E-DF18-49FF-B8D6-B9F002D8871B}|FinalGame.csproj|solutionrelative:gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Main.spritefont",
+              "DocumentMoniker": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Content\\Main.spritefont",
+              "RelativeDocumentMoniker": "Content\\Main.spritefont",
+              "ToolTip": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Content\\Main.spritefont",
+              "RelativeToolTip": "Content\\Main.spritefont",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-09T21:45:59.823Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "testLevel.level",
+              "DocumentMoniker": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Content\\Levels\\testLevel.level",
+              "RelativeDocumentMoniker": "Content\\Levels\\testLevel.level",
+              "ToolTip": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Content\\Levels\\testLevel.level",
+              "RelativeToolTip": "Content\\Levels\\testLevel.level",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-10T14:05:02.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "26.png",
+              "DocumentMoniker": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Content\\26.png",
+              "RelativeDocumentMoniker": "Content\\26.png",
+              "ToolTip": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Content\\26.png",
+              "RelativeToolTip": "Content\\26.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-04-10T14:03:37.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "custom.level",
+              "DocumentMoniker": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Content\\Levels\\custom.level",
+              "RelativeDocumentMoniker": "Content\\Levels\\custom.level",
+              "ToolTip": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Content\\Levels\\custom.level",
+              "RelativeToolTip": "Content\\Levels\\custom.level",
+              "ViewState": "AgIAAB8CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-10T14:01:20.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LevelDesigner.cs",
+              "DocumentMoniker": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\LevelDesigner.cs",
+              "RelativeDocumentMoniker": "LevelDesigner.cs",
+              "ToolTip": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\LevelDesigner.cs",
+              "RelativeToolTip": "LevelDesigner.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAwDYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T18:38:51.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Level.cs",
+              "DocumentMoniker": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Level.cs",
+              "RelativeDocumentMoniker": "Level.cs",
+              "ToolTip": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Level.cs",
+              "RelativeToolTip": "Level.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAAcwDcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T18:05:45.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Player.cs",
+              "RelativeDocumentMoniker": "Player.cs",
+              "ToolTip": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Player.cs",
+              "RelativeToolTip": "Player.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwDEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T18:04:29.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GameObject.cs",
+              "DocumentMoniker": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\GameObject.cs",
+              "RelativeDocumentMoniker": "GameObject.cs",
+              "ToolTip": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\GameObject.cs",
+              "RelativeToolTip": "GameObject.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T18:04:20.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Game1.cs",
+              "DocumentMoniker": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Game1.cs",
+              "RelativeDocumentMoniker": "Game1.cs",
+              "ToolTip": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Game1.cs",
+              "RelativeToolTip": "Game1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T18:18:43.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Enemy.cs",
+              "RelativeDocumentMoniker": "Enemy.cs",
+              "ToolTip": "C:\\Users\\mmcke\\OneDrive\\Desktop\\Group106-CAMN\\FinalGame\\Enemy.cs",
+              "RelativeToolTip": "Enemy.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwBIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T18:54:05.855Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
