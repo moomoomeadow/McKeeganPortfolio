@@ -1,0 +1,116 @@
+@font-face {
+  font-family: myFont; 
+  src: url(LifeSavers-Regular.ttf); 
+}
+
+body{
+     background-image: url(background.jpg);
+}
+
+#container {
+    display: flex;
+    padding-left: 100px;
+    width: 90%;
+    margin-top: 50px;
+}
+
+#fridge {
+    background: #eae0d5;
+    margin-left: 10px;
+    margin-top: 75px;
+    box-shadow: 3px 3px 6px #c6ac8f;
+    width: 600px;
+    height: 580px;
+    float: left;
+    text-align: center;
+}
+
+#sidebar {
+    background: #c6ac8f;
+    float: left;
+    width: 600px;
+    height: 580px;
+    margin-top: 75px;
+    margin-left: 5px;
+    box-shadow: 3px 3px 6px #5e503f;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.navbar {
+  display: grid;
+  grid-template-areas: 
+  "title title butt";
+  margin-bottom: 50px;
+  margin-left: 5px;
+  background-color: wheat;
+  position: fixed; 
+  width: 82%; 
+  text-align: center;
+  box-shadow: 3px 3px 6px #c6ac8f;
+  z-index: 3;
+  font-family: myFont;
+}
+
+button{
+    grid-area: butt;
+    width: 55%;
+    height: 55%;
+    justify-self: center;
+    align-self: center;
+    background-color: #c6ac8f;
+    font-size: large;
+    font-family: myFont;
+}
+
+h1{
+    grid-area: title;
+    justify-self: center;
+}
+
+.fluffySkirt{
+    width: 100px;
+    height: 150px;
+}
+
+.polkadot{
+    width: 150px;
+    height: 300px;
+}
+
+.plaidDress{
+    width: 140px;
+    height: 300px;
+}
+
+.shirt{
+    width: 125px;
+    height: 125px;
+}
+
+.sweater{
+    width: 125px;
+    height: 125px;
+}
+
+.jeans{
+    width: 125px;
+    height: 350px;
+}
+
+.sweatpants{
+    width: 150px;
+    height: 360px;
+}
+
+.body{
+    margin-top: -120px;
+    width: 550px;
+    height: 750px;
+}
+
+.moveable {
+    position: absolute;
+    padding: 10px 5px 1px 5px;
+    cursor: move;
+}
